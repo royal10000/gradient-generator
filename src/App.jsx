@@ -8,6 +8,7 @@ import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import Home from "./Home";
 import About from "./About";
 import Contact from "./Contact";
+import ExpenseTracker from "./ExpenseTracker";
 
 function PageNOtFound() {
   return <h1>Page not found</h1>;
@@ -15,7 +16,8 @@ function PageNOtFound() {
 const App = () => {
   return (
     <>
-      <BrowserRouter>
+    <ExpenseTracker />
+      {/* <BrowserRouter>
         <Link to="/">Home</Link> | <Link to="/about">About</Link> |{" "}
         <Link to="/contact">Contact</Link>
         <Routes>
@@ -25,7 +27,7 @@ const App = () => {
           <Route path="/contact" element={<Contact />}></Route>
           <Route path="*" element={<PageNOtFound />}j></Route>
         </Routes>
-      </BrowserRouter>
+      </BrowserRouter> */}
       {/* <Todo /> */}
       {/* <SimpleForm /> */}
       {/* <ColorGenerator /> */}
